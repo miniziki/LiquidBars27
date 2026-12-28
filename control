@@ -1,0 +1,11 @@
+Package: com.miniziki.liquidbars27
+Name: LiquidBars27
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: iOS 27 style floating glass navigation buttons, toolbars and tab bars for iOS 18.
+Maintainer: miniziki
+Author: miniziki
+Homepage: https://github.com/miniziki/LiquidBars27
+Section: Tweaks
+Depends: firmware (>= 18.0), firmware (<< 19.0), ellekit | mobilesubstrate, preferenceloader
+Recommends: com.opa334.altlist

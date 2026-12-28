@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>LiquidBars27</string>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>footerText</key>
+			<string>Close and reopen an app to see changes in it.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Enabled</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.miniziki.liquidbars27</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Bars</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>key</key>
+			<string>tabBar</string>
+			<key>label</key>
+			<string>Floating Tab Bar</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.miniziki.liquidbars27</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>key</key>
+			<string>navButtons</string>
+			<key>label</key>
+			<string>Floating Navigation Buttons</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.miniziki.liquidbars27</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>key</key>
+			<string>toolbars</string>
+			<key>label</key>
+			<string>Floating Toolbars</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.miniziki.liquidbars27</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Rim Intensity</string>
+			<key>footerText</key>
+			<string>How bright the glass edge is, from subtle to pronounced.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>key</key>
+			<string>rim</string>
+			<key>min</key>
+			<real>0.0</real>
+			<key>max</key>
+			<real>1.0</real>
+			<key>default</key>
+			<real>0.6</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.miniziki.liquidbars27</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Pill Inset</string>
+			<key>footerText</key>
+			<string>Space between the tab bar or toolbar and the screen edges, in points.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>key</key>
+			<string>inset</string>
+			<key>min</key>
+			<real>8.0</real>
+			<key>max</key>
+			<real>32.0</real>
+			<key>default</key>
+			<real>16.0</real>
+			<key>showValue</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.miniziki.liquidbars27</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Excluded Apps</string>
+			<key>footerText</key>
+			<string>Apps listed here keep their own bars. Separate bundle IDs with commas, for example com.spotify.client.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>id</key>
+			<string>blacklist</string>
+			<key>key</key>
+			<string>blacklist</string>
+			<key>label</key>
+			<string>Choose Apps</string>
+			<key>detail</key>
+			<string>ATLApplicationListMultiSelectionController</string>
+			<key>defaults</key>
+			<string>com.miniziki.liquidbars27</string>
+			<key>defaultApplicationSwitchValue</key>
+			<false/>
+			<key>useSearchBar</key>
+			<true/>
+			<key>sections</key>
+			<array>
+				<dict>
+					<key>sectionType</key>
+					<string>User</string>
+				</dict>
+				<dict>
+					<key>sectionType</key>
+					<string>System</string>
+				</dict>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSEditTextCell</string>
+			<key>key</key>
+			<string>blacklistIDs</string>
+			<key>label</key>
+			<string>Bundle IDs</string>
+			<key>defaults</key>
+			<string>com.miniziki.liquidbars27</string>
+			<key>noAutoCorrect</key>
+			<true/>
+			<key>autoCaps</key>
+			<string>none</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Respring</string>
+			<key>action</key>
+			<string>respring</string>
+		</dict>
+	</array>
+</dict>
+</plist>
